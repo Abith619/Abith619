@@ -11,11 +11,11 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "^53.0.20",
+    "expo": "^58.1.1",
     "expo-status-bar": "~2.2.3",
     "nativewind": "latest",
     "react": "19.0.0",
-    "react-native": "0.79.5",
+    "react-native": "0.88.2",
     "react-native-reanimated": "~3.17.4",
     "react-native-safe-area-context": "5.4.0"
   },
